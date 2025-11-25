@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Arsip Kepegawaian</title>
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+        background: #ffffff;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+    }
+
+    h2 {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    label {
+        font-size: 15px;
+        font-weight: 600;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.2s;
+    }
+
+    input:focus, select:focus {
+        border-color: #007bff;
+    }
+
+    .section-title {
+        font-size: 18px;
+        margin-top: 30px;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    .note {
+        font-size: 14px;
+        color: #c08900;
+        background: #fff8e5;
+        padding: 10px;
+        border-radius: 6px;
+        margin-bottom: 20px;
+        border-left: 4px solid #ffcc00;
+    }
+
+    .file-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .submit-btn {
+        background: #007bff;
+        color: white;
+        padding: 14px 22px;
+        border: none;
+        border-radius: 8px;
+        font-size: 17px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    .submit-btn:hover {
+        background: #0056c7;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>Upload Arsip Kepegawaian</h2>
+
+<form>
+
+    <!-- IDENTITAS -->
+    <div class="form-grid">
+        <div>
+            <label>Nama Pegawai</label>
+            <input type="text" required>
+        </div>
+
+        <div>
+            <label>Tempat Lahir</label>
+            <input type="text" required>
+        </div>
+
+        <div>
+            <label>Nomor Induk Pegawai (NIP)</label>
+            <input type="text" required>
+        </div>
+
+        <div>
+            <label>Jabatan</label>
+            <input type="text" required>
+        </div>
+
+        <div>
+            <label>Unit Kerja</label>
+            <input type="text" required>
+        </div>
+
+        <div>
+            <label>Status Pegawai</label>
+            <select required>
+                <option value="">Pilih Status</option>
+                <option>PNS</option>
+                <option>PPPK</option>
+                <option>Honorer</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- UPLOAD DOKUMEN -->
+    <div class="section-title">Upload Berkas (PDF, Maks 1MB per file)</div>
+    <div class="note">
+        ⚠️ Catatan: Sistem ini adalah tampilan demo. File yang diupload akan disimulasikan 
+        sebagai data teks. Untuk penyimpanan asli ke Google Drive, diperlukan backend API.
+    </div>
+
+    <div class="file-grid">
+        <div>
+            <label>Kartu Tanda Penduduk (KTP)</label>
+            <input type="file" accept="application/pdf">
+        </div>
+
+        <div>
+            <label>Kartu Keluarga (KK)</label>
+            <input type="file" accept="application/pdf">
+        </div>
+
+        <div>
+            <label>NPWP</label>
+            <input type="file" accept="application/pdf">
+        </div>
+
+        <div>
+            <label>TASPEN</label>
+            <input type="file" accept="application/pdf">
+        </div>
+    </div>
+
+    <button class="submit-btn">Simpan Arsip</button>
+
+</form>
+
+</body>
+</html>
